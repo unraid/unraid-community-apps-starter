@@ -8,9 +8,6 @@
   <!-- The Docker image this template installs. The owner is whoever publishes the image. -->
   <Repository>ghcr.io/GITHUB_OWNER_NAME/example-app:latest</Repository>
 
-  <!-- Web page of the Docker image -->
-  <Registry>https://ghcr.io/GITHUB_OWNER_NAME/example-app</Registry>
-
   <Network>bridge</Network>
   <Shell>bash</Shell>
   <Privileged>false</Privileged>
@@ -40,6 +37,9 @@
 
   <!-- Everything below is optional. To use a line, remove the comment marks around it. -->
 
+  <!-- Web page of the Docker image -->
+  <!-- <Registry>https://ghcr.io/GITHUB_OWNER_NAME/example-app</Registry> -->
+
   <!-- Different icons for each Unraid theme -->
   <!-- <Icon-black>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/icon-black.png</Icon-black> -->
   <!-- <Icon-white>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/icon-white.png</Icon-white> -->
@@ -57,8 +57,7 @@
   <!-- Extra words people might search for, separated by spaces -->
   <!-- <ExtraSearchTerms>example sample starter</ExtraSearchTerms> -->
 
-  <!-- What the user needs before installing -->
-  <!-- <Requires>A PostgreSQL database.</Requires> -->
+  <!-- If the user needs something before installing, add a Requires tag that says what. -->
 
   <!-- Only for a beta version of the app -->
   <!-- <Beta>true</Beta> -->

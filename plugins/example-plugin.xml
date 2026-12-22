@@ -1,6 +1,6 @@
 <Plugin>
   <!-- Delete this file if your repository does not ship plugins. -->
-  <!-- Every tag is explained at https://ca.unraid.net/submit/help/xml-field-reference -->
+  <!-- Most tags are explained at https://ca.unraid.net/submit/help/xml-field-reference -->
 
   <Name>Example Plugin</Name>
 
