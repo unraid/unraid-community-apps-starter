@@ -1,65 +1,56 @@
 <Plugin>
   <!-- Delete this file if your repository does not ship plugins. -->
-  <!-- Required fields -->
+  <!-- Every tag is explained at https://ca.unraid.net/submit/help/xml-field-reference -->
 
-  <!-- Name of the plugin -->
   <Name>Example Plugin</Name>
 
-  <!-- Plain text description -->
-  <Overview>Explain what this plugin does and why users should install it.</Overview>
-  
-  <!-- NOTE: PluginURL must match exactly the URL of the PluginURL in the .plg file-->
+  <!-- Must match the pluginURL in the .plg file exactly -->
   <PluginURL>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_PLUGIN_REPO/main/example-plugin.plg</PluginURL>
-  
-  <!-- Author of the plugin -->
-  <PluginAuthor>Your name, forum username etc</PluginAuthor>
 
-  
-  <!-- Optional entries -->
-  
-  <!-- If the plugin file has the support attribute <Support>...</Support> will be ignored in this file -->
-  <!-- NOTE: If the plugin file does not have the support attribute, <Support>...</Support> is REQUIRED -->
+  <!-- The plugin's author: your name or forum username -->
+  <PluginAuthor>YOUR_NAME</PluginAuthor>
+
+  <!-- Required, unless the .plg file has a support link. The link in the .plg file is used first. -->
   <Support>https://forums.unraid.net/topic/YOUR_SUPPORT_TOPIC</Support>
-  
-  <!-- Project page -->
+  <!-- Optional: the plugin's website, or its source code repository, such as on GitHub -->
   <Project>https://github.com/YOUR_GITHUB_USERNAME/YOUR_PLUGIN_REPO</Project>
 
-  <!-- Readme first file -->
-  <ReadMe>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_PLUGIN_REPO/main/README.md</ReadMe>
+  <!-- Description of the plugin. Plain text only. -->
+  <Overview>Explain what this plugin does and why users should install it.</Overview>
 
-  <!-- Discord invite code -->
-  <Discord>https://discord.gg/YOUR_DISCORD_INVITE_CODE</Discord>
-  
-  <!-- Valid category entries can be generated from the Application Categorizer plugin available in Apps -->
-  <Category>Tools:System</Category>
-  
-  <!-- If this plugin is a beta plugin, set Beta to true-->
-  <Beta>true</Beta>
+  <!-- One or more valid categories, separated by spaces. See the list at https://ca.unraid.net/submit/help/repository-xml -->
+  <Category>Tools:Utilities</Category>
 
-  <!-- Minimum and maximum Unraid version.  If the plugin file has min or max attributes these entries will be ignored-->
-  <MinVer>6.1</MinVer>
-  <MaxVer>7.3</MaxVer>
-
-  <!-- If this plugin is deprecated for all OS versions, set Deprecated to true -->
-  <Deprecated>true</Deprecated>
-
-  <!-- If the plugin is deprecated starting with a specific OS version, set DeprecatedMaxVer to the OS version-->
-  <DeprecatedMaxVer>7.2</DeprecatedMaxVer>
-  
-  <!-- If IconFA is specified, Icon will be ignored-->
+  <!-- Highly recommended: the plugin's icon. Use Icon or IconFA. If both are here, IconFA is used. -->
   <Icon>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_PLUGIN_REPO/main/icon.png</Icon>
-  <!-- font awesome 4.7 icon name without the fa- prefix-->
-  <IconFA>bolt</IconFA>
+  <!-- Font Awesome 4.7 icon name, without fa- at the start -->
+  <!-- <IconFA>list-alt</IconFA> -->
 
-  <!-- License of the plugin-->
-  <License>GPLv2</License>
+  <!-- Everything below is optional. To use a line, remove the comment marks around it. -->
 
-  <!-- Screenshots -->
-  <!-- You can add multiple screenshots by adding multiple <Screenshot> tags -->
-  <Screenshot>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_PLUGIN_REPO/main/screenshot.png</Screenshot>
-  
-  <!-- Video.  Youtube URLs are highlyrecommended -->
-  <!-- You can add multiple videos by adding multiple <Video> tags -->
-  <Video>https://www.youtube.com/watch?v=YOUR_YOUTUBE_VIDEO_ID</Video>
+  <!-- Instructions people should read before they install the plugin -->
+  <!-- <ReadMe>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_PLUGIN_REPO/main/README.md</ReadMe> -->
 
+  <!-- Discord link for this plugin -->
+  <!-- <Discord>https://discord.gg/YOUR_INVITE_CODE</Discord> -->
+
+  <!-- Only for a beta version of the plugin -->
+  <!-- <Beta>true</Beta> -->
+
+  <!-- Lowest and highest Unraid version the plugin works on. Leave out a tag if there is no limit. -->
+  <!-- The min and max values in the .plg file replace these. -->
+  <!-- <MinVer>7.0.0</MinVer> -->
+  <!-- <MaxVer>7.2.99</MaxVer> -->
+
+  <!-- Only if people should no longer install the plugin -->
+  <!-- <Deprecated>true</Deprecated> -->
+  <!-- The last Unraid version the plugin is meant for. It is shown as deprecated on newer versions. -->
+  <!-- <DeprecatedMaxVer>7.2.99</DeprecatedMaxVer> -->
+
+  <!-- The plugin's license: its name, or a link to it -->
+  <!-- <License>MIT</License> -->
+
+  <!-- Pictures of the plugin and YouTube videos. Repeat a tag to add more. -->
+  <!-- <Screenshot>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_PLUGIN_REPO/main/screenshot.png</Screenshot> -->
+  <!-- <Video>https://www.youtube.com/watch?v=YOUR_YOUTUBE_VIDEO_ID</Video> -->
 </Plugin>

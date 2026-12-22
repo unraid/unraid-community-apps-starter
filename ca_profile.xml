@@ -1,24 +1,26 @@
 <CommunityApplications>
-  <!-- Required profile -->
+  <!-- Required. This file is about you, not about your apps. Say who you are and what you like to share. Markdown supported. -->
   <Profile>
-    Describe what users will find in this repository, which apps or plugins you maintain, and where they should go for support.  Markdown supported
+    Hi, I'm YOUR_NAME. I'm an Unraid user sharing what I think the community would find useful.
   </Profile>
-  <!-- Optional icon -->
+
+  <!-- Any picture that represents you, such as a photo of yourself or a logo. Change icon.svg to the name of your file. -->
   <Icon>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/icon.svg</Icon>
-  <!-- Optional web page -->
-  <WebPage>https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME</WebPage>
-  <!-- Optional support and donation links -->
-  <Forum>https://forums.unraid.net/topic/YOUR_SUPPORT_TOPIC</Forum>
-  <!-- Optional Discord link -->
-  <Discord>https://discord.gg/YOUR_INVITE_CODE</Discord>
-  <!-- Optional donation link -->
-  <DonateLink>https://github.com/sponsors/YOUR_GITHUB_USERNAME</DonateLink>
-  <!-- Optional donation text -->
-  <DonateText>Support this project</DonateText>
-  <!-- Optional photos -->
-  <Photo>URL to any photos</Photo>
-  <!-- You can add multiple photos by adding multiple <Photo> tags -->
-  <!-- Optional videos -->
-  <Video>URL to any video.  Youtube URLs are recommended</Video>
-  <!-- You can add multiple videos by adding multiple <Video> tags -->
+
+  <!-- Everything below is optional. To use a line, remove the comment marks around it. -->
+
+  <!-- Your own web page, if you have one -->
+  <!-- <WebPage>https://YOUR_WEBSITE</WebPage> -->
+
+  <!-- Support links -->
+  <!-- <Forum>https://forums.unraid.net/topic/YOUR_SUPPORT_TOPIC</Forum> -->
+  <!-- <Discord>https://discord.gg/YOUR_INVITE_CODE</Discord> -->
+
+  <!-- Donation link, and the short text shown with it -->
+  <!-- <DonateLink>https://github.com/sponsors/YOUR_GITHUB_USERNAME</DonateLink> -->
+  <!-- <DonateText>Support this project</DonateText> -->
+
+  <!-- Pictures and YouTube videos. Repeat a tag to add more. -->
+  <!-- <Photo>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/photo.jpg</Photo> -->
+  <!-- <Video>https://www.youtube.com/watch?v=YOUR_YOUTUBE_VIDEO_ID</Video> -->
 </CommunityApplications>
